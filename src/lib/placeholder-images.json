@@ -1,3 +1,112 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Cozy interior of Porto Coffee",
+      "imageUrl": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWZlJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzcwNzg3Nzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cafe interior"
+    },
+    {
+      "id": "about",
+      "description": "Outdoor seating area of the cafe",
+      "imageUrl": "https://images.unsplash.com/photo-1546072533-72256bac6a51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxvdXRkb29yJTIwY2FmZXxlbnwwfHx8fDE3NzA3NjQxNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "outdoor cafe"
+    },
+    {
+      "id": "menu-espresso",
+      "description": "A classic espresso shot",
+      "imageUrl": "https://images.unsplash.com/photo-1646257861487-60fa89bef25f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZXNwcmVzc28lMjBzaG90fGVufDB8fHx8MTc3MDc5MDkxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "espresso shot"
+    },
+    {
+      "id": "menu-cappuccino",
+      "description": "A frothy cappuccino",
+      "imageUrl": "https://images.unsplash.com/photo-1659553653381-d98d2a831b8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXBwdWNjaW5vJTIwY29mZmVlfGVufDB8fHx8MTc3MDc2OTk0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cappuccino coffee"
+    },
+    {
+      "id": "menu-iced-latte",
+      "description": "A refreshing iced latte",
+      "imageUrl": "https://images.unsplash.com/photo-1621221814951-fa755dd0c993?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpY2VkJTIwY29mZmVlfGVufDB8fHx8MTc3MDgzOTk3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iced coffee"
+    },
+    {
+      "id": "menu-affogato",
+      "description": "Ice cream with espresso",
+      "imageUrl": "https://images.unsplash.com/photo-1622322076203-25ae52e5d0c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhZmZvZ2F0byUyMGRlc3NlcnR8ZW58MHx8fHwxNzcwODQ5NjMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "affogato dessert"
+    },
+    {
+      "id": "menu-sandwich",
+      "description": "A delicious club sandwich",
+      "imageUrl": "https://images.unsplash.com/photo-1665233272941-ae681d11fc06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjbHViJTIwc2FuZHdpY2h8ZW58MHx8fHwxNzcwNzQ4NTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "club sandwich"
+    },
+    {
+      "id": "menu-croissant",
+      "description": "A buttery croissant",
+      "imageUrl": "https://images.unsplash.com/photo-1618667060775-1fe102237f94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcm9pc3NhbnQlMjBwYXN0cnl8ZW58MHx8fHwxNzcwODAyMDI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "croissant pastry"
+    },
+    {
+      "id": "menu-cake",
+      "description": "A slice of chocolate cake",
+      "imageUrl": "https://images.unsplash.com/photo-1576618148423-df549bcb6972?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaG9jb2xhdGUlMjBjYWtlfGVufDB8fHx8MTc3MDc2NzIxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate cake"
+    },
+    {
+      "id": "menu-juice",
+      "description": "A glass of fresh orange juice",
+      "imageUrl": "https://images.unsplash.com/photo-1613478223719-2ab802602423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxvcmFuZ2UlMjBqdWljZXxlbnwwfHx8fDE3NzA3MzQzOTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "orange juice"
+    },
+    {
+      "id": "menu-smoothie",
+      "description": "A strawberry smoothie",
+      "imageUrl": "https://images.unsplash.com/photo-1621797350487-c8996f886ab1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3RyYXdiZXJyeSUyMHNtb290aGllfGVufDB8fHx8MTc3MDg0OTYzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "strawberry smoothie"
+    },
+    {
+      "id": "menu-mojito",
+      "description": "A non-alcoholic mojito",
+      "imageUrl": "https://images.unsplash.com/photo-1697029237968-aff8846b2d8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2ppdG8lMjBkcmlua3xlbnwwfHx8fDE3NzA4NDk2MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mojito drink"
+    },
+    {
+      "id": "gallery-1",
+      "description": "View of the cafe from the outside",
+      "imageUrl": "https://images.unsplash.com/photo-1574374752751-f511f816b69b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYWZlJTIwZXh0ZXJpb3J8ZW58MHx8fHwxNzcwODQ5NjMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cafe exterior"
+    },
+    {
+      "id": "gallery-2",
+      "description": "A cup of coffee with latte art",
+      "imageUrl": "https://images.unsplash.com/photo-1670404161009-29548c027d06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsYXR0ZSUyMGFydHxlbnwwfHx8fDE3NzA3OTM2MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "latte art"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A display of fresh pastries",
+      "imageUrl": "https://images.unsplash.com/photo-1769615020912-fded8493d75f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwYXN0cnklMjBkaXNwbGF5fGVufDB8fHx8MTc3MDg0OTYzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pastry display"
+    },
+    {
+      "id": "gallery-4",
+      "description": "People chatting and enjoying their time",
+      "imageUrl": "https://images.unsplash.com/photo-1590650046871-92c887180603?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZW9wbGUlMjB0YWxraW5nfGVufDB8fHx8MTc3MDc5NDg5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "people talking"
+    },
+    {
+      "id": "gallery-5",
+      "description": "The sunny outdoor terrace seating",
+      "imageUrl": "https://images.unsplash.com/photo-1694659589047-64e59133764a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvdXRkb29yJTIwdGVycmFjZXxlbnwwfHx8fDE3NzA4NDk2MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "outdoor terrace"
+    },
+    {
+      "id": "gallery-6",
+      "description": "A friendly barista preparing coffee",
+      "imageUrl": "https://images.unsplash.com/photo-1655655555296-a742bde9c446?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFyaXN0YSUyMGNvZmZlZXxlbnwwfHx8fDE3NzA3Nzk3NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "barista coffee"
+    }
+  ]
 }
