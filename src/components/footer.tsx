@@ -30,7 +30,7 @@ export function Footer() {
           </div>
           <div className="flex flex-col items-center md:items-end">
              <h3 className="font-semibold font-headline text-foreground mb-4">Follow Us</h3>
-             <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-muted-foreground hover:text-primary transition-colors">
+             <a href="https://www.facebook.com/portocoffeelamarsa" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-muted-foreground hover:text-primary transition-colors">
                 <Facebook className="h-6 w-6" />
                 <span className="sr-only">Facebook</span>
              </a>

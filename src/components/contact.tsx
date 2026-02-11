@@ -41,7 +41,7 @@ export function Contact() {
                 <CardContent>
                     <p className="text-muted-foreground mb-4">Check our community-managed Facebook page for updates and events.</p>
                      <Button asChild className="w-full md:w-auto">
-                        <Link href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                        <Link href="https://www.facebook.com/portocoffeelamarsa" target="_blank" rel="noopener noreferrer">
                             <Facebook className="mr-2 h-5 w-5" />
                             Visit Facebook Page
                         </Link>
